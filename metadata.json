@@ -1,0 +1,6 @@
+{
+  "name": "Kōrero Notes",
+  "description": "Mobile-first voice notes PWA for New Zealand English speakers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
